@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  app:
+    container_name: tf-ui-viewer
+    image: akmalx/tf-ui-viewer-beta:1.3
+    restart: always
+
+    ports:
+      - "7001:7001"
+
+    env_file:
+      - .env
+
+networks:
+  bridge:
+    external: true

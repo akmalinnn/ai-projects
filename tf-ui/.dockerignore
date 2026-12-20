@@ -1,0 +1,41 @@
+# Git
+
+.git
+.gitignore
+
+# Node / Frontend
+
+node_modules
+tf-ui-viewer-frontend/node_modules
+tf-ui-viewer-frontend/dist
+
+# Logs
+
+*.log
+
+# Env files
+
+.env
+.env.*
+
+# OS / Editor
+
+.DS_Store
+.vscode
+.idea
+
+# Build artifacts
+
+bin
+build
+dist
+
+# Go cache / test
+
+*.test
+*.out
+
+# Docker (optional)
+
+docker-compose.yml
+docker-compose.override.yml

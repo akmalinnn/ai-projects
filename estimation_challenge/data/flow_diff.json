@@ -1,0 +1,586 @@
+{
+  "diff_flow_00_0003_frame_00001.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "testing"
+  },
+  "diff_flow_00_0003_frame_00002.jpg.npy": {
+    "speed": -1.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00003.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00004.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00005.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00006.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00007.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00008.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "testing"
+  },
+  "diff_flow_00_0003_frame_00009.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00010.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00011.jpg.npy": {
+    "speed": 2.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00012.jpg.npy": {
+    "speed": 1.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00013.jpg.npy": {
+    "speed": -3.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00014.jpg.npy": {
+    "speed": -1.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00015.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00016.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00017.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00018.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00019.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00020.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00021.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00022.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00023.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00024.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00025.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00026.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00027.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00028.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00029.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00030.jpg.npy": {
+    "speed": 1.0,
+    "data_type": "testing"
+  },
+  "diff_flow_00_0003_frame_00031.jpg.npy": {
+    "speed": 3.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00032.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00033.jpg.npy": {
+    "speed": -1.0,
+    "data_type": "testing"
+  },
+  "diff_flow_00_0003_frame_00034.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00035.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "testing"
+  },
+  "diff_flow_00_0003_frame_00036.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00037.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00038.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00039.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00040.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00041.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00042.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00043.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00044.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00045.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "testing"
+  },
+  "diff_flow_00_0003_frame_00046.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00047.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00048.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00049.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00050.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00051.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00052.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00053.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00054.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00055.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00056.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00057.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00058.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00059.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00060.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00061.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00062.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00063.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "testing"
+  },
+  "diff_flow_00_0003_frame_00064.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00065.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00066.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00067.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00068.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00069.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00070.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00071.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00072.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "testing"
+  },
+  "diff_flow_00_0003_frame_00073.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00074.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00075.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00076.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00077.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00078.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00079.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00080.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00081.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00082.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00083.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00084.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00085.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00086.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00087.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00088.jpg.npy": {
+    "speed": -23.5,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00089.jpg.npy": {
+    "speed": -23.5,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00090.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00091.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00092.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "testing"
+  },
+  "diff_flow_00_0003_frame_00093.jpg.npy": {
+    "speed": 8.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00094.jpg.npy": {
+    "speed": 5.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00095.jpg.npy": {
+    "speed": 1.0,
+    "data_type": "validation"
+  },
+  "diff_flow_00_0003_frame_00096.jpg.npy": {
+    "speed": 1.0,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00097.jpg.npy": {
+    "speed": 26.5,
+    "data_type": "training"
+  },
+  "diff_flow_00_0003_frame_00098.jpg.npy": {
+    "speed": 26.5,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00001.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00002.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00003.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00004.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00005.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_06_0023_frame_00006.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00007.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00008.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00009.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "testing"
+  },
+  "diff_flow_06_0023_frame_00010.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "testing"
+  },
+  "diff_flow_06_0023_frame_00011.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00012.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_06_0023_frame_00013.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00014.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00015.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00016.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00017.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_06_0023_frame_00018.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00019.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "testing"
+  },
+  "diff_flow_06_0023_frame_00020.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00021.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_06_0023_frame_00022.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00023.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00024.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_06_0023_frame_00025.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00026.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00027.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00028.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00029.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00030.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00031.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00032.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "testing"
+  },
+  "diff_flow_06_0023_frame_00033.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00034.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00035.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00036.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00037.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_06_0023_frame_00038.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "validation"
+  },
+  "diff_flow_06_0023_frame_00039.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "testing"
+  },
+  "diff_flow_06_0023_frame_00040.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00041.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00042.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00043.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00044.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00045.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00046.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00047.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "training"
+  },
+  "diff_flow_06_0023_frame_00048.jpg.npy": {
+    "speed": 0.0,
+    "data_type": "testing"
+  }
+}

@@ -1,5 +1,7 @@
 # AI Projects: Computer Vision and Generative Media Experiments
 
+> **Project created:** 2026-12-20 (original repository creation date)
+
 This repository is a consolidated experimental workspace for computer vision, motion estimation, image segmentation, video completion, speed estimation, generative-image interfaces, and inference tooling.
 
 It is not one single model. It is a collection of related experiments that explore how visual data moves from input, through learned representations and task-specific models, to an interpretable output.
